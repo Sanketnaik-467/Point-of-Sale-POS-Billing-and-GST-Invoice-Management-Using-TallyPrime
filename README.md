@@ -32,7 +32,7 @@ Executed a practical Point of Sale (POS) billing project in TallyPrime, covering
 💠GST Accounting 
 💠Inventory Management 
 💠Discount Configuration 
-💠Invoice Processing 
+💠Invoice Processing
 💠Payment Handling
 
 ## Project Outcome

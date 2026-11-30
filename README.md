@@ -27,13 +27,14 @@ Executed a practical Point of Sale (POS) billing project in TallyPrime, covering
 <img src="https://github.com/Sanketnaik-467/Point-of-Sale-POS-Billing-and-GST-Invoice-Management-Using-TallyPrime/blob/d5de3cf1f083e24183b18b460bd607b598b8934f/POI%20voucher%202.png" alt="Image Description" width="700">
 
 ## Technical Skills Demonstrated
-💠TallyPrime  
-💠POS Billing 
-💠GST Accounting 
-💠Inventory Management 
-💠Discount Configuration 
-💠Invoice Processing
-💠Payment Handling
+
+- TallyPrime
+- POS Billing
+- GST Accounting
+- Inventory Management
+- Discount Configuration
+- Invoice Processing
+- Payment Handling
 
 ## Project Outcome
 Successfully configured and processed two POS billing scenarios, gaining practical experience in retail invoice generation, item-wise discount management, GST calculation, and payment reconciliation.
